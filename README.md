@@ -4,7 +4,7 @@
 
 **EIS and Edge AI: measure, analyse, detect**
 
-<img src="<img width="979" height="567" alt="concept" src="https://github.com/user-attachments/assets/a240025f-3720-4a40-bb3a-63ec07b5f8b4" />
+<img src="< />
 " alt="Concept illustration" width="800">
 
 *Concept illustration only. Not a real setup or experimental result.*
@@ -49,7 +49,8 @@ Laboratory identification methods usually need costly instruments and skilled op
 ## 🔄 Detection Method
 
 <div align="center">
-<img src="methodology_flowchart.png" alt="Methodology flowchart" width="500">
+<img src="<img width="979" height="567" alt="concept" src="https://github.com/user-attachments/assets/f4ae5864-4542-4f4c-af53-82cf1c277327" />
+.png" alt="Methodology flowchart" width="500">
 </div>
 
 ## ⚠️ Challenges
