@@ -4,7 +4,8 @@
 
 **EIS and Edge AI: measure, analyse, detect**
 
-<img src="concept.jpg" alt="Concept illustration" width="800">
+<img src="<img width="979" height="567" alt="concept" src="https://github.com/user-attachments/assets/a240025f-3720-4a40-bb3a-63ec07b5f8b4" />
+" alt="Concept illustration" width="800">
 
 *Concept illustration only. Not a real setup or experimental result.*
 
