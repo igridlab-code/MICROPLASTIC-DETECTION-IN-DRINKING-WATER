@@ -61,9 +61,9 @@ Laboratory identification methods usually need costly instruments and skilled op
 ## 👥 Team
 
 | Name | Register No. |
-|---M.ravi kumar---|811224104069--------------|
-|---p.kasiviswam---|811224104032--------------|
-|---c.dharshini---|811224104032--------------|
+M.ravi kumar-811224104069
+p.kasiviswam-811224104032
+c.dharshini-811224104032
 
 
 | *Add name* | *Add number* |
