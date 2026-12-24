@@ -40,7 +40,7 @@ Laboratory identification methods usually need costly instruments and skilled op
 
 <div align="center">
 
-"<img width="979" height="567" alt="concept" src="https://github.com/user-attachments/assets/f4ae5864-4542-4f4c-af53-82cf1c277327" />
+<img width="979" height="567" alt="concept" src="https://github.com/user-attachments/assets/f4ae5864-4542-4f4c-af53-82cf1c277327" />
 
 </div>
 
