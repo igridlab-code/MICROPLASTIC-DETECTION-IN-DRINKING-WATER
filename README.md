@@ -39,9 +39,9 @@ Laboratory identification methods usually need costly instruments and skilled op
 ## 🔄 Detection Method
 
 <div align="center">
-<img src="<img width="979" height="567" alt="concept" src="https://github.com/user-attachments/assets/3fc9759d-ac7f-454f-8731-ca58ce839e1d" />
+
 "<img width="979" height="567" alt="concept" src="https://github.com/user-attachments/assets/f4ae5864-4542-4f4c-af53-82cf1c277327" />
-" 
+
 </div>
 
 ## ⚠️ Challenges
